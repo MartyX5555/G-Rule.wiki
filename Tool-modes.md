@@ -23,7 +23,7 @@ This works like the between 2 walls, but you can define the magnitude (distance)
 
 
 ## Space Mode
-This creates a point, that can be either a fixed position in the world (i mean, map) or located at zero position (vector(0,0,0)), calculating distance/angle between that and YOU. This helps since in maps like multiverse, you cannot put points due to map pushing source to limit (traces are broken), making that measuring the map with you and the center or some place a viable way to workaround this. Still, you would be likely to be unable measure other stuff like planets, though.
+This creates a point, that can be either a fixed position in the world (i mean, map) or located at zero position (vector(0,0,0)), calculating distance/angle between that and YOU. This helps since in maps like multiverse, you cannot put points due to map pushing source to limit (traces are broken), making that measuring the map with you and the center or some place a viable way to workaround this, however, if you need to measure specific places of a big map, you can use manual controls to put the points without the need of a trace.
 
 > [!TIP]
 > A good practice is setting the zero point within the spawn before going at million kilometers away, due to the traces failing to hit beyond a point. If far away and unable to go back, write 'kill' in console
