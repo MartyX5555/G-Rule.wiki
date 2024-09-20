@@ -1,2 +1,1 @@
-# Welcome
-Documentation can be found in the right section of your screen
+Documentation can be found in the right section of your screen.
