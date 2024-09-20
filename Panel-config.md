@@ -34,7 +34,7 @@ Here you select the unit you want to use.
 
 ![image](https://github.com/user-attachments/assets/59f6e72f-952e-4694-b2f3-832801fc7f75)
 
-In this box you can choose the mode this tool will use to operate. For a complete explanation of these modes you can go here.
+In this box you can choose the mode this tool will use to operate. For a complete explanation of these modes you can go [here](https://github.com/MartyX5555/G-Rule/wiki/Tool-modes).
 
 
 
