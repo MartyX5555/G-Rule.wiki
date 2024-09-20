@@ -7,7 +7,7 @@ This page will explain you the modes the G-Rule has.
 The basic of all modes. Sets 2 points and you will get the distance and angle between them. **_They are static by default_** (including on props), but they can be attached if you active the **_Attach points to props_** checkbox. The whole point of this is giving the freedom to measure from any position, or with the aid of smartsnap or other snap tool.
 
 ## Basic - Snap to prop
-Similar to the Basic mode, but this one is equipped with a grid aligment, that works similarly to PA snapping (Precision Aligment). **The alignment only works with Entities**, leaving the world to work like the basic.
+Similar to the Basic mode, but this one is equipped with a grid alignment, that works similarly to PA snapping (Precision Aligment). **The alignment only works with Entities**, leaving the world to work like the basic.
 
 ## HitPlane - between 2 walls
 This mode creates a backtrace thats **perpendicular to** the surface you applied the Point, then this backtrace hits the potential solid it finds, returning the distance and angle between the HitPos and the HitPlane. This is the right tool to measure the space between walls (the reason of its name), but you can also measure other areas like the map length.
