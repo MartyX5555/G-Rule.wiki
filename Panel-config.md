@@ -17,7 +17,7 @@ Sets if the real life units should use the Architecture scale factor. You can se
 Use this to show the whole unit name instead of the shortened one.
 
 ## Attach points to props
-Makes points to be attached if they placed on entities, making they as soon as the parent moves too. 
+Makes points to be attached if they placed on entities, making they move as soon as the parent moves too. 
 
 > [!NOTE]  
 > This control option is only available for the basic modes.
